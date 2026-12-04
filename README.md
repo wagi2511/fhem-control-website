@@ -27,13 +27,23 @@ Browser captures of the actual local preview / Browser-Aufnahmen der lokalen Vor
 
 - `index.html`, `en/index.html`: complete German and English pages, separate metadata and language links.
 - `assets/site.css`, `assets/site.js`: responsive design, reduced-motion support and theme selection.
-- `assets/images/`: original app icon, small display variants, and selected iPhone/iPad captures with **real measurements**. The iPhone settings image containing LAN server addresses is **not** included.
+- `assets/images/`: original app icon, small display variants, and selected iPhone/iPad app screenshots. The iPhone settings image containing LAN server addresses is **not** included.
 - `previews/`: local desktop and mobile captures of the actual website.
 
-The original screenshots are available as PNGs for full-size views; optimized WebP derivatives are used in-page. **Both iPhone and iPad screenshots show real readings.** The iPad interface visibly says “DEMO” / “Demohaus”; these values are real according to the owner, not invented sample measurements. The app separately has an offline demo mode with example data. The screenshots are not evidence of which mode or server supplied the readings.
+The original screenshots are available as PNGs for full-size views; optimized WebP derivatives are used in-page. The site makes no claim about the origin of readings in these screenshots. The iPad images visibly contain “DEMO”, “Demohaus” and, in the rooms screenshot, “Synthetische Beispieldaten · keine FHEM-Verbindung”. Resolve any discrepancy about their provenance before publishing.
+
+## App Store badge at release
+
+The App Store controls stay inactive in both languages until a public listing exists. The hero markup contains **commented-out** DE/EN link templates and `assets/site.css` includes sizing for the official badge. On release:
+
+1. Obtain the current **official, language-specific App Store download badge** from Apple's marketing resources and check its usage guidelines. Store the unmodified artwork as `assets/images/app-store-badge-de.svg` and `assets/images/app-store-badge-en.svg` (or update both templates if Apple provides another format). Do not redraw the Apple logo or invent a badge.
+2. Verify the public listing URL, activate the corresponding template in each HTML page, and remove the inactive App Store placeholder. Check badge artwork, accessible link text and click-through in both languages on desktop and mobile.
+3. Perform the image and Git-history privacy review below **before** making the repository or site public.
 
 ## Before any public deployment
 
-This is a **local-only repository**. Do not enable GitHub Pages or claim that the source/App Store links are live yet. The canonical, hreflang, Open Graph and sitemap URLs assume a **future** `https://wagi2511.github.io/fhem-control-website/` GitHub Pages deployment; verify and update all of them if the eventual hostname/path differs. Confirm the public App Store listing and the source repository's visibility before replacing the deliberately inactive buttons with real download/source links. **Before publishing any repository history or site assets, confirm that the real iPad screenshots and their visible readings may be made public, or replace them with approved images and prepare a clean history.** Review the current privacy/legal pages before publication. Serving the site via GitHub Pages involves GitHub's own network/data processing; the existing privacy notice is linked, never duplicated here.
+This is a **local-only repository**. Do not enable GitHub Pages or claim that the source/App Store links are live yet. The canonical, hreflang, Open Graph and sitemap URLs assume a **future** `https://wagi2511.github.io/fhem-control-website/` GitHub Pages deployment; verify and update all of them if the eventual hostname/path differs. Confirm the public App Store listing and the source repository's visibility before replacing the deliberately inactive buttons with real download/source links.
+
+**Image/history release gate:** Inspect *all* PNG/WebP originals and derivatives, full-size links, and `previews/` captures for server addresses, names, personally identifying details and readings not approved for publication. Review *all reachable Git commits*, not just the working tree; verify that no excluded images or sensitive versions remain in history. If any file is not approved, replace it and prepare a clean history **before** adding a remote. The iPad screenshots' visible demo/sample-data labels must be reconciled with the owner's description, and explicit approval for public use of the images and readings is still required. Review the current privacy/legal pages before publication. Serving the site via GitHub Pages involves GitHub's own network/data processing; the existing privacy notice is linked, never duplicated here.
 
 **No changes** were made to the app, its source repositories or the hosted privacy repository.

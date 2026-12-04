@@ -101,6 +101,9 @@ a.button:hover { transform: translateY(-2px); }
 .button-quiet { border: 1px solid #718c9c; color: #f4fbff; }
 .button-quiet:hover { color: #fff; }
 .button-unavailable { color: #d4e7ef; background: #ffffff14; border: 1px solid #ffffff3b; cursor: default; opacity: .89; }
+/* For the unmodified official Apple artwork once a verified App Store URL is available. */
+.app-store-badge { display: inline-block; }
+.app-store-badge img { width: 160px; height: auto; }
 .hero-explore { display: inline-flex; gap: .6rem; align-items: center; font-size: .85rem; color: #a7eddb; text-underline-offset: .3em; font-weight: 700; }
 .hero-explore:hover { color: #fff; }
 .hero-note { margin: 1.4rem 0 0; font-size: .83rem; color: #c0d0e0; }
@@ -234,7 +237,8 @@ a.button:hover { transform: translateY(-2px); }
 }
 @media (max-width: 650px) {
   .container { width: min(100% - 2.2rem, 1232px); }
-  .section { padding-block: 4.7rem; }
+  .section { padding-block: 4.1rem; }
+  .section-heading { margin-bottom: 2.5rem; }
   .header-inner { min-height: 67px; gap: .55rem; }
   .brand { gap: .5rem; font-size: .75rem; }
   .brand img { width: 34px; height: 34px; border-radius: 9px; }
@@ -262,11 +266,11 @@ a.button:hover { transform: translateY(-2px); }
   .shot-grid-phone { grid-template-columns: 1fr 1fr; gap: 1.5rem .85rem; }
   .shot-card a { border-radius: 20px; }
   .shot-card img { border-radius: 14px; }
-  .showcase-label-spaced { margin-top: 4rem; }
+  .showcase-label-spaced { margin-top: 3.3rem; }
   .tablet-feature, .privacy-grid, .open-grid, .roadmap-grid { grid-template-columns: 1fr; }
   .tablet-frame { max-width: min(100%, 410px); }
   .tablet-copy { margin-top: 1rem; }
-  .demo-banner { display: block; }
+  .demo-banner { display: block; margin-top: 3.3rem; }
   .demo-banner .pill { margin-bottom: 1rem; }
   .demo-banner .text-link { margin-top: 1.2rem; }
   .steps { grid-template-columns: 1fr 1fr; gap: .65rem; }
@@ -275,6 +279,7 @@ a.button:hover { transform: translateY(-2px); }
   .steps h3 { font-size: 1.05rem; }
   .steps p { font-size: .8rem; }
   .support-card { display: block; }
+  .support-section { padding-top: 0; }
   .support-card .button { margin-top: 1.5rem; }
   .footer-grid { grid-template-columns: 1fr; }
   .site-footer nav { justify-content: start; }
