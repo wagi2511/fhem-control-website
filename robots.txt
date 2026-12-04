@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://wagi2511.github.io/fhem-control-website/sitemap.xml
