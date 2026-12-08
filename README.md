@@ -32,18 +32,16 @@ Browser captures of the actual local preview / Browser-Aufnahmen der lokalen Vor
 
 The original screenshots are available as PNGs for full-size views; optimized WebP derivatives are used in-page. The site makes no claim about the origin of readings in these screenshots. The iPad images visibly contain “DEMO”, “Demohaus” and, in the rooms screenshot, “Synthetische Beispieldaten · keine FHEM-Verbindung”. Resolve any discrepancy about their provenance before publishing.
 
-## App Store badge at release
+## App Store badge prepared
 
-The App Store controls stay inactive in both languages until a public listing exists. The hero markup contains **commented-out** DE/EN link templates and `assets/site.css` includes sizing for the official badge. On release:
+The hero uses the unmodified official German and English badges downloaded from Apple's marketing-tools endpoint, stored locally as `assets/images/app-store-badge-de.svg` and `assets/images/app-store-badge-en.svg`. Apple's badge artwork and trademarks are not covered by this website's MIT license; Apple's usage guidelines apply. The links target the supplied URL `https://apps.apple.com/app/fhem-control-2-0/id6823746114`; the source repository links target `https://github.com/wagi2511/fhem-control-2.0-source`. None of these website changes is published yet.
 
-1. Obtain the current **official, language-specific App Store download badge** from Apple's marketing resources and check its usage guidelines. Store the unmodified artwork as `assets/images/app-store-badge-de.svg` and `assets/images/app-store-badge-en.svg` (or update both templates if Apple provides another format). Do not redraw the Apple logo or invent a badge.
-2. Verify the public listing URL, activate the corresponding template in each HTML page, and remove the inactive App Store placeholder. Check badge artwork, accessible link text and click-through in both languages on desktop and mobile.
-3. Perform the image and Git-history privacy review below **before** making the repository or site public.
+**Release gate:** Apple currently returns HTTP 404 for this listing URL (also with `/de/` and `/us/`); the iTunes lookup for ID `6823746114` returns `resultCount: 0`. Recheck public availability before publishing this site. Check Apple's badge usage guidelines when publishing.
 
 ## Before any public deployment
 
-This is a **local-only repository**. Do not enable GitHub Pages or claim that the source/App Store links are live yet. The canonical, hreflang, Open Graph and sitemap URLs assume a **future** `https://wagi2511.github.io/fhem-control-website/` GitHub Pages deployment; verify and update all of them if the eventual hostname/path differs. Confirm the public App Store listing and the source repository's visibility before replacing the deliberately inactive buttons with real download/source links.
+The named GitHub repository now exists **privately and empty**; local `origin` points to it, but no site files have been pushed. Do not push this image history, make the repository public or enable GitHub Pages before final approval. The planned product website address is `https://wagi2511.github.io/fhem-control-website/`, already used for canonical, hreflang, Open Graph and sitemap URLs; confirm after GitHub Pages is enabled. The source repository is still private and the App Store URL is not publicly reachable as of this preparation.
 
 **Image/history release gate:** Inspect *all* PNG/WebP originals and derivatives, full-size links, and `previews/` captures for server addresses, names, personally identifying details and readings not approved for publication. Review *all reachable Git commits*, not just the working tree; verify that no excluded images or sensitive versions remain in history. If any file is not approved, replace it and prepare a clean history **before** adding a remote. The iPad screenshots' visible demo/sample-data labels must be reconciled with the owner's description, and explicit approval for public use of the images and readings is still required. Review the current privacy/legal pages before publication. Serving the site via GitHub Pages involves GitHub's own network/data processing; the existing privacy notice is linked, never duplicated here.
 
-**No changes** were made to the app, its source repositories or the hosted privacy repository.
+**No changes** were made to the app code or hosted privacy repository.
